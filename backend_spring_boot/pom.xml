@@ -86,7 +86,7 @@
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-web</artifactId>
-            <version>5.3.30</version>
+            <version>7.0.9</version>
         </dependency>
     </dependencies>
 
